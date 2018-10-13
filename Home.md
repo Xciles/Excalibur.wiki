@@ -6,7 +6,7 @@ This wiki contains instructions on how to use Excalibur and tips & tricks for co
 
 
 **iOS**
-* [Scrollviews](ios-scrollviews)
+* [How to create working Scrollviews](Scrollviews-in-iOS)
 
 
 **Android**
